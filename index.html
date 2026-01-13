@@ -370,8 +370,33 @@
 
     const btnMultiplicar = document.getElementById("btnMultiplicar");
     btnMultiplicar.addEventListener("click", multiplicar);
+
+    // ========== FORMULARIO REGISTRO CON CLASE ==========
+    class Persona {
+        constructor(nombre, apellido) {
+            this.nombre = nombre;
+            this.apellido = apellido;
+        }
+
+        getNombreCompleto() {
+            return this.nombre + " " + this.apellido;
+        }
+    }
+
+    function registrar() {
+        const txtNombre = document.getElementById("txtNombre");
+        const txtApellido = document.getElementById("txtApellido");
+        const txtNombreCompleto = document.getElementById("txtNombreCompleto");
+        
+        const persona = new Persona(txtNombre.value, txtApellido.value);
+        
+        const nombreCompleto = persona.getNombreCompleto();
+        
+        txtNombreCompleto.value = nombreCompleto;
+    }
+
+    const btnRegistrar = document.getElementById("btnRegistrar");
+    btnRegistrar.addEventListener("click", registrar);
 </script>
-</body>
-</html>
 </body>
 </html>
