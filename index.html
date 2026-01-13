@@ -353,5 +353,25 @@
     <footer class="footer">
         Derechos reservados a Paola Nicole Mendoza Ordoñez
     </footer>
+    <script>
+    // ========== FORMULARIO MULTIPLICAR ==========
+    function multiplicar() {
+        const txtNumero1 = document.getElementById("txtNumero1");
+        const txtNumero2 = document.getElementById("txtNumero2");
+        const txtResultado = document.getElementById("txtResultado");
+        
+        const num1 = parseInt(txtNumero1.value);
+        const num2 = parseInt(txtNumero2.value);
+        
+        const resultado = num1 * num2;
+        
+        txtResultado.value = resultado;
+    }
+
+    const btnMultiplicar = document.getElementById("btnMultiplicar");
+    btnMultiplicar.addEventListener("click", multiplicar);
+</script>
+</body>
+</html>
 </body>
 </html>
